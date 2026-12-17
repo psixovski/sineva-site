@@ -1,0 +1,25 @@
+/* кнопка наверх */
+.to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  background-color: #384854;
+  color: #f7fbfc;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.to-top[hidden] {
+  display: none;
+}
+
+/* фильтр */
+[data-filter] ~ [hidden],
+[data-type][hidden] {
+  display: none !important;
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог яхт и катеров — Синева Круиз</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/script.css">
+</head>
+<body>
+
+  <header class="header wrap">
+    <a href="index.html" class="logo"><img src="img/logo.svg" alt="Синева Круиз"></a>
+    <nav class="menu">
+      <a href="catalog.html" aria-current="page">каталог</a>
+      <a href="routes.html">маршруты</a>
+      <a href="index.html#events">мероприятия</a>
+      <a href="index.html#catering">кейтеринг</a>
+      <a href="index.html#music">живая музыка</a>
+      <a href="index.html#faq">сервис</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="intro">
+      <h1>Каталог яхт и катеров</h1>
+      <p>Все суда выходят только с капитаном и командой. Выберите подходящее под вашу компанию и настроение.</p>
+      <div class="filters" data-filter="#fleet">
+        <button type="button" data-value="all" aria-pressed="true">Все</button>
+        <button type="button" data-value="kater" aria-pressed="false">Катера</button>
+        <button type="button" data-value="yacht" aria-pressed="false">Яхты</button>
+        <button type="button" data-value="sail" aria-pressed="false">Парусные</button>
+      </div>
+    </section>
+
+    <section class="fleet" id="fleet" aria-label="Суда">
+        <article class="boat" id="sineva" data-type="kater">
+          <img class="boat-photo" src="img/catalog/sineva.jpg" alt="Катер «Синева»">
+          <h2 class="boat-title">Катер «Синева»</h2>
+          <p class="boat-text">Открытая палуба с мягкими диванами и тентом от солнца.</p>
+          <ul class="specs">
+            <li><img src="img/icons/length.svg" alt="Длина">11 метров</li>
+            <li><img src="img/icons/guests.svg" alt="Гостей">до 12</li>
+            <li><img src="img/icons/clock.svg" alt="Аренда">от 1 ч.</li>
+          </ul>
+          <div class="boat-price">
+            <p class="price">13.000 руб. <span>| час</span></p>
+            <a class="button" href="booking.html?boat=sineva">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="varda" data-type="yacht">
+          <img class="boat-photo" src="img/catalog/varda.jpg" alt="Яхта «Варда»">
+          <h2 class="boat-title">Яхта «Варда»</h2>
+          <p class="boat-text">Моторная яхта с салоном и верхней палубой.</p>
+          <ul class="specs">
+            <li><img src="img/icons/length.svg" alt="Длина">6 метров</li>
+            <li><img src="img/icons/guests.svg" alt="Гостей">до 12</li>
+            <li><img src="img/icons/clock.svg" alt="Аренда">от 2 ч.</li>
+          </ul>
+          <div class="boat-price">
+            <p class="price">18.000 руб. <span>| час</span></p>
+            <a class="button" href="booking.html?boat=varda">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="kranchi" data-type="kater">
+          <img class="boat-photo" src="img/catalog/kranchi.jpg" alt="Катер «Кранчи»">
+          <h2 class="boat-title">Катер «Кранчи»</h2>
+          <p class="boat-text">Тёмный корпус, закрытый салон и диваны на носу и корме. Подходит для прогулки по каналам.</p>
+          <ul class="specs">
+            <li><img src="img/icons/length.svg" alt="Длина">6 метров</li>
+            <li><img src="img/icons/guests.svg" alt="Гостей">до 10</li>
+            <li><img src="img/icons/clock.svg" alt="Аренда">от 2 ч.</li>
+          </ul>
+          <div class="boat-price">
+            <p class="price">16.000 руб. <span>| час</span></p>
+            <a class="button" href="booking.html?boat=kranchi">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="chaparral" data-type="kater">
+          <img class="boat-photo" src="img/catalog/chaparral.jpg" alt="Катер «Chaparral»">
+          <h2 class="boat-title">Катер «Chaparral»</h2>
+          <p class="boat-text">Быстрый катер для выхода на Неву.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=chaparral">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="nord" data-type="kater">
+          <img class="boat-photo" src="img/catalog/nord.jpg" alt="Катер «Норд»">
+          <h2 class="boat-title">Катер «Норд»</h2>
+          <p class="boat-text">Белый открытый катер с обтекаемым корпусом.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=nord">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="stingray" data-type="kater">
+          <img class="boat-photo" src="img/catalog/stingray.jpg" alt="Катер «Stingray»">
+          <h2 class="boat-title">Катер «Stingray»</h2>
+          <p class="boat-text">Небольшой катер для спокойной прогулки по рекам и каналам.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=stingray">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="onyx" data-type="kater">
+          <img class="boat-photo" src="img/catalog/onyx.jpg" alt="Катер «Оникс»">
+          <h2 class="boat-title">Катер «Оникс»</h2>
+          <p class="boat-text">Просторный катер с крытым салоном.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=onyx">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="imperatrica" data-type="kater">
+          <img class="boat-photo" src="img/catalog/imperatrica.jpg" alt="Катер «Императрица»">
+          <h2 class="boat-title">Катер «Императрица»</h2>
+          <p class="boat-text">Катер с отделкой из дерева и салоном под крышей, для торжественного вечера на воде.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=imperatrica">Забронировать</a>
+          </div>
+        </article>
+        <article class="boat" id="freya" data-type="sail">
+          <img class="boat-photo" src="img/catalog/freya.jpg" alt="Парусная яхта «Фрея»">
+          <h2 class="boat-title">Парусная яхта «Фрея»</h2>
+          <p class="boat-text">Прогулка под парусом.</p>
+          <p class="specs-note">Характеристики уточняйте у менеджера</p>
+          <div class="boat-price">
+            <p class="price">Цена по запросу</p>
+            <a class="button" href="booking.html?boat=freya">Забронировать</a>
+          </div>
+        </article>
+    </section>
+
+    <section class="how">
+      <h2>Как забронировать</h2>
+      <ol>
+        <li><h3>Подбор судна</h3><p>Выберите яхту в каталоге — под вашу компанию и настроение</p></li>
+        <li><h3>Маршрут</h3><p><a href="routes.html">Нева, разводные мосты, залив</a> или свои точки на карте</p></li>
+        <li><h3>Услуги на борту</h3><p>Живая музыка, кейтеринг, гид-экскурсовод — и всё, что по душе</p></li>
+        <li><h3>Заявка</h3><p>Оставьте её — менеджер свяжется с вами и обсудит детали</p></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-columns">
+      <div>
+        <h2>Аренда судна</h2>
+        <ul>
+          <li><a href="catalog.html?type=kater">Прогулка на катере</a></li>
+          <li><a href="catalog.html?type=yacht">Прогулка на яхте</a></li>
+          <li><a href="catalog.html?type=sail">Прогулка на парусной яхте</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Услуги</h2>
+        <ul>
+          <li><a href="index.html#catering">Кейтеринг</a></li>
+          <li><a href="index.html#services">Экскурсии</a></li>
+          <li><span>Подарочные сертификаты</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Информация</h2>
+        <ul>
+          <li><a href="routes.html#pier">Контакты</a></li>
+          <li><a href="index.html">О нас</a></li>
+          <li><a href="index.html#faq">Условия бронирования</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Синева Круиз</span>
+        <span>Оферта</span> <span>Политика конфиденциальности</span> <span>Согласие на обработку персональных данных</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

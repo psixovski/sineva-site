@@ -1,0 +1,282 @@
+@font-face {
+  font-family: "Kazimir";
+  src: url("../fonts/kazimir-text-light.woff2") format("woff2"),
+       local("Kazimir Text Light"), local("KazimirText-Light");
+  font-weight: 300;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Kazimir", Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  font-size: clamp(16px, 0.5vw + 14px, 18px);
+  line-height: 1.55;
+  color: #f7fbfc;
+  text-shadow: 0 1px 2px rgba(6, 13, 22, 0.45);
+  background-color: #556873;
+  background-image:
+    radial-gradient(78.1% 14.1% at 80.1% 89.4%, rgba(70, 85, 95, 0.26), rgba(70, 85, 95, 0) 75%),
+    radial-gradient(78.1% 14.1% at 19.5% 77.4%, rgba(123, 141, 153, 0.28), rgba(123, 141, 153, 0) 75%),
+    radial-gradient(78.1% 14.1% at 78.1% 63.3%, rgba(70, 85, 95, 0.28), rgba(70, 85, 95, 0) 75%),
+    radial-gradient(78.1% 14.1% at 23.4% 50.2%, rgba(119, 137, 149, 0.3), rgba(119, 137, 149, 0) 75%),
+    radial-gradient(78.1% 14.1% at 82% 37.2%, rgba(70, 85, 95, 0.3), rgba(70, 85, 95, 0) 75%),
+    radial-gradient(78.1% 14.1% at 19.5% 25.1%, rgba(123, 141, 153, 0.32), rgba(123, 141, 153, 0) 75%),
+    radial-gradient(62.5% 7.8% at 50% 0.3%, rgba(138, 155, 165, 0.85), rgba(138, 155, 165, 0) 65%),
+    radial-gradient(43% 7.2% at 14.8% 3.2%, rgba(125, 143, 157, 0.45), rgba(125, 143, 157, 0) 70%),
+    radial-gradient(43% 7.6% at 87.1% 4.8%, rgba(109, 130, 144, 0.45), rgba(109, 130, 144, 0) 70%),
+    radial-gradient(50.8% 8% at 50% 9%, rgba(70, 85, 95, 0.55), rgba(70, 85, 95, 0) 70%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3, p, ol, ul {
+  margin: 0;
+  padding: 0;
+  font-weight: 300;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+.wrap {
+  width: min(1360px, 100% - 32px);
+  margin-inline: auto;
+}
+
+/* шапка */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px 40px;
+  padding-top: 24px;
+}
+
+.logo img {
+  width: clamp(200px, 20vw, 294px);
+}
+
+.menu {
+  display: flex;
+  flex: 1 1 560px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 4px 20px;
+  padding: 10px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 28px;
+  background-color: rgba(255, 255, 255, 0.05);
+  font-size: clamp(17px, 1.2vw, 22px);
+}
+
+.menu [aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* заголовок и фильтр */
+.intro {
+  margin-block: clamp(48px, 6vw, 96px) 48px;
+  text-align: center;
+}
+
+.intro h1 {
+  font-size: clamp(32px, 3.5vw, 48px);
+  line-height: 1.2;
+}
+
+.intro p {
+  max-width: 640px;
+  margin: 16px auto 0;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.filters button {
+  padding: 8px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 24px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background-color: #fbfaf6;
+  color: #384854;
+  text-shadow: none;
+}
+
+/* сетка каталога */
+.fleet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 24px;
+}
+
+/* строки карточки выровнены с соседними */
+.boat {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 5;
+  row-gap: 14px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 16px 32px rgba(6, 13, 22, 0.2);
+  overflow-wrap: anywhere;
+}
+
+.boat-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.boat-title {
+  font-size: clamp(24px, 2vw, 30px);
+  line-height: 1.25;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.specs li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.specs img {
+  width: 24px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.specs-note {
+  align-self: stretch;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  opacity: 0.8;
+}
+
+.boat-price {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.price {
+  font-size: 22px;
+}
+
+.button {
+  padding: 10px 24px;
+  border-radius: 6px;
+  background-color: #fbfaf6;
+  color: #384854;
+  text-shadow: none;
+}
+
+/* шаги */
+.how {
+  margin-top: 96px;
+}
+
+.how h2 {
+  margin-bottom: 32px;
+  font-size: clamp(28px, 3vw, 40px);
+}
+
+.how ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 24px;
+}
+
+.how li {
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.how h3 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.how p a {
+  text-decoration: underline;
+}
+
+/* подвал */
+.footer {
+  margin-top: 64px;
+  padding-block: 8px 48px;
+  background-image: linear-gradient(to bottom, rgba(20, 32, 40, 0), rgba(16, 27, 34, 0.42));
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 32px 20px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer h2 {
+  margin-bottom: 12px;
+  font-size: clamp(26px, 2.2vw, 36px);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}

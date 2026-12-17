@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Синева Круиз</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/routes.css">
+  <link rel="stylesheet" href="css/script.css">
+</head>
+<body>
+
+  <header class="container-xxl pt-3">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid px-0">
+        <a class="navbar-brand" href="index.html"><img src="img/logo.svg" width="220" alt="Синева Круиз"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav menu px-3 mt-3 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="catalog.html">каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="routes.html">маршруты</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#events">мероприятия</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#catering">кейтеринг</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#music">живая музыка</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#faq">сервис</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container-xxl">
+
+    <section class="row justify-content-center my-5">
+      <div class="col-12 col-lg-8">
+        <h1 class="display-5 text-center mb-4">Бронирование</h1>
+        <form class="card glass p-3 p-md-4" id="booking" action="success.html" novalidate>
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="boat">Судно</label>
+              <select class="form-select" id="boat" required>
+                <option value="">Выберите судно</option>
+                <option value="sineva">Катер «Синева»</option>
+                <option value="varda">Яхта «Варда»</option>
+                <option value="kranchi">Катер «Кранчи»</option>
+                <option value="chaparral">Катер «Chaparral»</option>
+                <option value="nord">Катер «Норд»</option>
+                <option value="stingray">Катер «Stingray»</option>
+                <option value="onyx">Катер «Оникс»</option>
+                <option value="imperatrica">Катер «Императрица»</option>
+                <option value="freya">Парусная яхта «Фрея»</option>
+              </select>
+              <div class="invalid-feedback">Выберите судно</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="date">Дата</label>
+              <input class="form-control" type="date" id="date" required>
+              <div class="invalid-feedback">Укажите дату не раньше сегодняшней</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="name">Ваше имя</label>
+              <input class="form-control" type="text" id="name" autocomplete="name" pattern=".*\S.*" required>
+              <div class="invalid-feedback">Напишите, как к вам обращаться</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="phone">Телефон</label>
+              <input class="form-control" type="tel" id="phone" autocomplete="tel" placeholder="+7 900 000-00-00" pattern="\+?[0-9\s\(\)\-]{10,18}" required>
+              <div class="invalid-feedback">Введите номер телефона</div>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-light btn-lg px-5">Забронировать</button>
+              <p class="small mt-2 mb-0">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer mt-5 py-4">
+    <div class="container-xxl">
+      <div class="row g-4 border-top pt-4">
+        <div class="col-12 col-md-4">
+          <h2>Аренда судна</h2>
+          <ul class="list-unstyled mt-3">
+            <li><a href="catalog.html?type=kater" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Прогулка на катере</a></li>
+            <li><a href="catalog.html?type=yacht" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Прогулка на яхте</a></li>
+            <li><a href="catalog.html?type=sail" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Прогулка на парусной яхте</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2>Услуги</h2>
+          <ul class="list-unstyled mt-3">
+            <li><a href="index.html#catering" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Кейтеринг</a></li>
+            <li><a href="index.html#services" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Экскурсии</a></li>
+            <li><span>Подарочные сертификаты</span></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2>Информация</h2>
+          <ul class="list-unstyled mt-3">
+            <li><a href="routes.html#pier" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Контакты</a></li>
+            <li><a href="index.html" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">О нас</a></li>
+            <li><a href="index.html#faq" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Условия бронирования</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-md-row flex-wrap gap-2 gap-md-4 border-top mt-4 pt-4 small">
+        <span>© 2026 Синева Круиз</span>
+        <span>Оферта</span> <span>Политика конфиденциальности</span> <span>Согласие на обработку персональных данных</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
